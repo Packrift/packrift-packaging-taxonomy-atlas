@@ -1,0 +1,16 @@
+# Packrift Packaging Taxonomy Atlas
+
+Public URL: https://packrift-packaging-taxonomy-atlas.vercel.app/
+Generated: 2026-06-01T10:35:32Z
+Source: Packrift public catalog product graph snapshot
+
+This is a public taxonomy and attribute reference for Packrift packaging SKUs. It exposes families, product types, top public tags, price bands, inventory bands, weight bands, dimension bands, and data files for agent-commerce discovery.
+
+- Homepage: https://packrift-packaging-taxonomy-atlas.vercel.app/
+- Methodology: https://packrift-packaging-taxonomy-atlas.vercel.app/methodology/
+- Data: https://packrift-packaging-taxonomy-atlas.vercel.app/data/
+- Sitemap: https://packrift-packaging-taxonomy-atlas.vercel.app/sitemap.xml
+- JSON: https://packrift-packaging-taxonomy-atlas.vercel.app/data/taxonomy-atlas.json
+- CSV: https://packrift-packaging-taxonomy-atlas.vercel.app/data/taxonomy-atlas.csv
+
+Boundaries: no supplier cost, margin, private order, customer, cart, or freight quote data is included. Packrift.com product pages and checkout remain the buying source of truth.

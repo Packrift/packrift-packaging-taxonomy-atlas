@@ -1,0 +1,14 @@
+{
+  "@context": "https://www.w3.org/ns/dcat.jsonld",
+  "@type": "Dataset",
+  "title": "Packrift Packaging Taxonomy Atlas",
+  "description": "Public Packrift packaging taxonomy and SKU attribute reference.",
+  "landingPage": "https://packrift-packaging-taxonomy-atlas.vercel.app",
+  "distribution": [
+    {
+      "@type": "Distribution",
+      "downloadURL": "https://packrift-packaging-taxonomy-atlas.vercel.app/data/taxonomy-atlas.csv",
+      "mediaType": "text/csv"
+    }
+  ]
+}

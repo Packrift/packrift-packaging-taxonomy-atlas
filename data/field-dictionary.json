@@ -1,0 +1,18 @@
+{
+  "sku": "Public Packrift taxonomy field: sku",
+  "title": "Public Packrift taxonomy field: title",
+  "family_label": "Public Packrift taxonomy field: family_label",
+  "product_type": "Public Packrift taxonomy field: product_type",
+  "google_product_category": "Public Packrift taxonomy field: google_product_category",
+  "product_url": "Public Packrift taxonomy field: product_url",
+  "price": "Public Packrift taxonomy field: price",
+  "inventory": "Public Packrift taxonomy field: inventory",
+  "weight_lb": "Public Packrift taxonomy field: weight_lb",
+  "length_in": "Public Packrift taxonomy field: length_in",
+  "width_in": "Public Packrift taxonomy field: width_in",
+  "height_in": "Public Packrift taxonomy field: height_in",
+  "price_band": "Public Packrift taxonomy field: price_band",
+  "weight_band": "Public Packrift taxonomy field: weight_band",
+  "dimension_band": "Public Packrift taxonomy field: dimension_band",
+  "inventory_band": "Public Packrift taxonomy field: inventory_band"
+}

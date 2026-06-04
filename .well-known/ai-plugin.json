@@ -1,0 +1,17 @@
+{
+  "schema_version": "v1",
+  "name_for_human": "Packrift Packaging Taxonomy Atlas",
+  "name_for_model": "packrift_packaging_taxonomy_atlas",
+  "description_for_human": "Public Packrift packaging taxonomy and SKU attribute reference.",
+  "description_for_model": "Use this public Packrift taxonomy atlas to inspect packaging SKU families, product types, tags, and public attribute bands. Do not treat it as live checkout, freight, inventory guarantee, margin, or supplier-cost data.",
+  "auth": {
+    "type": "none"
+  },
+  "api": {
+    "type": "openapi",
+    "url": "https://packrift-packaging-taxonomy-atlas.vercel.app/openapi.json"
+  },
+  "logo_url": "https://packrift-packaging-taxonomy-atlas.vercel.app/icon.svg",
+  "contact_email": "support@packrift.com",
+  "legal_info_url": "https://packrift.com/policies/terms-of-service"
+}

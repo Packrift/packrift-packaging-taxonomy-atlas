@@ -1,0 +1,22 @@
+{
+  "identifier": {
+    "identifierType": "URL",
+    "identifier": "https://packrift-packaging-taxonomy-atlas.vercel.app"
+  },
+  "creators": [
+    {
+      "name": "Packrift LLC"
+    }
+  ],
+  "titles": [
+    {
+      "title": "Packrift Packaging Taxonomy Atlas"
+    }
+  ],
+  "publisher": "Packrift LLC",
+  "publicationYear": "2026",
+  "types": {
+    "resourceTypeGeneral": "Dataset",
+    "resourceType": "Public catalog taxonomy reference"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-06-04T03:56:38Z",
+  "repo": "https://github.com/Packrift/packrift-packaging-taxonomy-atlas",
+  "source_site": "https://packrift-packaging-taxonomy-atlas.vercel.app/",
+  "source_build_summary": "data/stats.json",
+  "public_boundary": "already-public static Packaging Taxonomy Atlas corpus only; local deployment/proof/build artifacts and private commerce material excluded",
+  "included_public_corpus": {
+    "public_package_files_before_checksums_regen": 4981,
+    "public_package_files_after_validation": 4984,
+    "html_files": 4958,
+    "sku_html_pages": 4854,
+    "family_html_pages_including_index": 14,
+    "product_type_html_pages_including_index": 25,
+    "tag_html_pages_including_index": 41,
+    "price_band_html_pages_including_index": 5,
+    "weight_band_html_pages_including_index": 5,
+    "dimension_band_html_pages_including_index": 7,
+    "inventory_band_html_pages_including_index": 4
+  },
+  "excluded_from_public_repo": [
+    ".vercel",
+    ".vercel/**",
+    ".vercelignore",
+    "vercel.json",
+    "vercel-*.log",
+    "vercel-*.json",
+    "STATUS-*.md",
+    "build_packaging_taxonomy_atlas.py",
+    "*.mjs",
+    "candidate-ledger-*.csv",
+    "*probe*.json",
+    "*probes*.json",
+    "*recheck*.json",
+    "*submit*.json",
+    "*submissions*.json",
+    "*resubmit*.json",
+    "*followup*.json",
+    "*indexnow*.json",
+    "*wayback*.json",
+    "surface-recheck-*.json"
+  ],
+  "count_treatment": {
+    "github_repo": "count as one verified third-party source surface only after public GitHub readback passes",
+    "software_heritage": "count as one submitted/pending SWH surface after accepted request; promote to verified non-GitHub archive/source surface only after succeeded/full with non-null snapshot",
+    "duplicates": "do not count raw/API/readme/browser duplicate views, source atlas routes, sitemap URLs, Wayback captures, sidecars, IndexNow receipts, Packrift.com product pages, or local source folder separately"
+  },
+  "validation_receipt": "package-validation-2026-06-04-0358-UTC.json"
+}

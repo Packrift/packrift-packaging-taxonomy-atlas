@@ -1,0 +1,27 @@
+{
+  "name": "packrift-packaging-taxonomy-atlas",
+  "title": "Packrift Packaging Taxonomy Atlas",
+  "description": "Public Packrift packaging taxonomy and SKU attribute reference.",
+  "homepage": "https://packrift-packaging-taxonomy-atlas.vercel.app",
+  "created": "2026-06-01T10:35:32Z",
+  "licenses": [
+    {
+      "name": "Packrift public reference terms",
+      "path": "https://packrift.com/policies/terms-of-service"
+    }
+  ],
+  "resources": [
+    {
+      "name": "taxonomy-atlas",
+      "path": "data/taxonomy-atlas.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "taxonomy-atlas-json",
+      "path": "data/taxonomy-atlas.json",
+      "format": "json",
+      "mediatype": "application/json"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+title: Packrift Packaging Taxonomy Atlas
+authors:
+  - name: Packrift LLC
+version: 1.0.0
+date-released: 2026-06-01
+url: https://packrift-packaging-taxonomy-atlas.vercel.app/

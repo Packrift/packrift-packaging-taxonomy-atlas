@@ -1,0 +1,133 @@
+{
+  "checks": {
+    "csv_files_parsed": 1,
+    "csv_rows": {
+      "data/taxonomy-atlas.csv": 4855
+    },
+    "excluded_artifact_hits": [],
+    "file_count": 4983,
+    "html_file_count": 4958,
+    "json_files_parsed": 13,
+    "jsonl_files_parsed": 1,
+    "live_readbacks": {
+      "/": {
+        "bytes": 27929,
+        "content_type": "text/html; charset=utf-8",
+        "status": 200,
+        "url": "https://packrift-packaging-taxonomy-atlas.vercel.app/"
+      },
+      "/.well-known/agent-manifest.json": {
+        "bytes": 3693,
+        "content_type": "application/json; charset=utf-8",
+        "status": 200,
+        "url": "https://packrift-packaging-taxonomy-atlas.vercel.app/.well-known/agent-manifest.json"
+      },
+      "/.well-known/ai-plugin.json": {
+        "bytes": 832,
+        "content_type": "application/json; charset=utf-8",
+        "status": 200,
+        "url": "https://packrift-packaging-taxonomy-atlas.vercel.app/.well-known/ai-plugin.json"
+      },
+      "/agent-manifest.json": {
+        "bytes": 3693,
+        "content_type": "application/json; charset=utf-8",
+        "status": 200,
+        "url": "https://packrift-packaging-taxonomy-atlas.vercel.app/agent-manifest.json"
+      },
+      "/data/stats.json": {
+        "bytes": 683,
+        "content_type": "application/json; charset=utf-8",
+        "status": 200,
+        "url": "https://packrift-packaging-taxonomy-atlas.vercel.app/data/stats.json"
+      },
+      "/data/taxonomy-atlas.csv": {
+        "bytes": 1464365,
+        "content_type": "text/csv; charset=utf-8",
+        "status": 200,
+        "url": "https://packrift-packaging-taxonomy-atlas.vercel.app/data/taxonomy-atlas.csv"
+      },
+      "/data/taxonomy-atlas.schema.json": {
+        "bytes": 1790,
+        "content_type": "application/json; charset=utf-8",
+        "status": 200,
+        "url": "https://packrift-packaging-taxonomy-atlas.vercel.app/data/taxonomy-atlas.schema.json"
+      },
+      "/datacite.json": {
+        "bytes": 444,
+        "content_type": "application/json; charset=utf-8",
+        "status": 200,
+        "url": "https://packrift-packaging-taxonomy-atlas.vercel.app/datacite.json"
+      },
+      "/datapackage.json": {
+        "bytes": 748,
+        "content_type": "application/json; charset=utf-8",
+        "status": 200,
+        "url": "https://packrift-packaging-taxonomy-atlas.vercel.app/datapackage.json"
+      },
+      "/dcat.jsonld": {
+        "bytes": 480,
+        "content_type": "application/ld+json",
+        "status": 200,
+        "url": "https://packrift-packaging-taxonomy-atlas.vercel.app/dcat.jsonld"
+      },
+      "/icon.svg": {
+        "bytes": 346,
+        "content_type": "image/svg+xml",
+        "status": 200,
+        "url": "https://packrift-packaging-taxonomy-atlas.vercel.app/icon.svg"
+      },
+      "/llms.txt": {
+        "bytes": 1070,
+        "content_type": "text/plain; charset=utf-8",
+        "status": 200,
+        "url": "https://packrift-packaging-taxonomy-atlas.vercel.app/llms.txt"
+      },
+      "/openapi.json": {
+        "bytes": 885,
+        "content_type": "application/json; charset=utf-8",
+        "status": 200,
+        "url": "https://packrift-packaging-taxonomy-atlas.vercel.app/openapi.json"
+      },
+      "/robots.txt": {
+        "bytes": 97,
+        "content_type": "text/plain; charset=utf-8",
+        "status": 200,
+        "url": "https://packrift-packaging-taxonomy-atlas.vercel.app/robots.txt"
+      },
+      "/sitemap.xml": {
+        "bytes": 755247,
+        "content_type": "application/xml",
+        "status": 200,
+        "url": "https://packrift-packaging-taxonomy-atlas.vercel.app/sitemap.xml"
+      }
+    },
+    "live_sitemap_matches_local": true,
+    "live_stats": {
+      "average_price": 74.073,
+      "average_weight_lb": 16.908,
+      "claim_boundary": "No supplier cost, margin, customer, cart, order, freight quote, or live availability guarantee is published.",
+      "dimension_band_pages": 6,
+      "family_pages": 13,
+      "generated_at": "2026-06-01T10:35:32Z",
+      "inventory_band_pages": 3,
+      "price_band_pages": 4,
+      "product_type_pages": 24,
+      "published_sku_pages": 4854,
+      "source": "Packrift public catalog product graph snapshot",
+      "source_file": "product_spec_graph_current.csv",
+      "source_row_policy": "AI_APPROVE and merchant IN_STOCK rows with public SKU, title, handle, price, inventory, and weight.",
+      "tag_pages": 40,
+      "weight_band_pages": 4
+    },
+    "live_stats_match_local": true,
+    "private_marker_hits": [],
+    "sitemap_missing_local_files": [],
+    "sitemap_url_count": 4976,
+    "sku_html_pages": 4854
+  },
+  "errors": [],
+  "package_root": ".",
+  "source_site": "https://packrift-packaging-taxonomy-atlas.vercel.app/",
+  "status": "pass",
+  "validated_at": "2026-06-04T03:58:06Z"
+}

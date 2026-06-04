@@ -1,0 +1,17 @@
+{
+  "generated_at": "2026-06-01T10:35:32Z",
+  "source": "Packrift public catalog product graph snapshot",
+  "source_file": "product_spec_graph_current.csv",
+  "published_sku_pages": 4854,
+  "family_pages": 13,
+  "product_type_pages": 24,
+  "tag_pages": 40,
+  "price_band_pages": 4,
+  "weight_band_pages": 4,
+  "dimension_band_pages": 6,
+  "inventory_band_pages": 3,
+  "average_price": 74.073,
+  "average_weight_lb": 16.908,
+  "source_row_policy": "AI_APPROVE and merchant IN_STOCK rows with public SKU, title, handle, price, inventory, and weight.",
+  "claim_boundary": "No supplier cost, margin, customer, cart, order, freight quote, or live availability guarantee is published."
+}

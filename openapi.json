@@ -1,0 +1,45 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Packrift Packaging Taxonomy Atlas",
+    "version": "1.0.0",
+    "description": "Public Packrift packaging taxonomy atlas."
+  },
+  "servers": [
+    {
+      "url": "https://packrift-packaging-taxonomy-atlas.vercel.app"
+    }
+  ],
+  "paths": {
+    "/data/stats.json": {
+      "get": {
+        "summary": "Atlas stats",
+        "responses": {
+          "200": {
+            "description": "Stats JSON"
+          }
+        }
+      }
+    },
+    "/data/taxonomy-atlas.json": {
+      "get": {
+        "summary": "Taxonomy rows",
+        "responses": {
+          "200": {
+            "description": "Taxonomy JSON"
+          }
+        }
+      }
+    },
+    "/sitemap.xml": {
+      "get": {
+        "summary": "Sitemap",
+        "responses": {
+          "200": {
+            "description": "XML sitemap"
+          }
+        }
+      }
+    }
+  }
+}
